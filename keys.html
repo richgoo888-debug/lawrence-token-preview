@@ -1,0 +1,119 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方案三 · 团队 Key｜企业管理员后台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#292826;background:#f2f1ef;--brand:#995e4c;--tint:#f5ede9;--line:#e9e6e3;--muted:#75716e;font:16px/1.55 "PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+#shell{max-width:1240px;min-width:1000px;margin:0 auto;background:#fff;min-height:665px}header,section,.bar,nav,.row,.logo,footer{display:flex;align-items:center;gap:13px}header{height:71px;border-bottom:1px solid var(--line);padding:0 30px}header strong{font:700 24px Georgia;letter-spacing:-.8px}header span{border-left:1px solid var(--line);padding-left:19px;color:var(--muted)}.logo{height:33px;width:33px;justify-content:center;background:var(--brand);border-radius:10px;color:white;font:italic bold 26px Georgia}.sp{flex:1}
+main{display:flex;min-height:602px}aside{width:193px;background:#fcfbfa;border-right:1px solid var(--line);padding:31px 14px;display:flex;flex-direction:column;gap:6px}aside small{padding:0 12px;margin-bottom:10px;letter-spacing:1px}aside button{background:none;text-align:left;border:none;padding:12px 11px;color:#66615f}svg{vertical-align:-4px;margin-right:10px}aside button.on{background:var(--tint);color:var(--brand);font-weight:600}article{padding:30px 36px 36px;flex:1;min-width:0}h1,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.6px}h3{font-size:18px}p,small,.quiet{color:var(--muted);font-size:14px}p{margin-top:4px}button,input,select{font:inherit;font-size:15px;border:1px solid #dfdddb;color:inherit;border-radius:8px;background:white;padding:8px 15px}button{cursor:pointer;white-space:nowrap}button:hover{filter:brightness(.96)}.primary{color:white;background:var(--brand);border-color:var(--brand)}.link{background:none;padding:4px 6px;border:0;color:var(--brand);font-weight:500}.bar{justify-content:space-between;margin-bottom:21px}.box,.metrics,.paper{border:1px solid var(--line);border-radius:13px;overflow:hidden;margin-top:18px}.box{padding:20px 22px}.metrics{display:flex;background:#faf9f8;padding:19px 0}.metrics>div{padding:0 22px;flex:1;border-right:1px solid var(--line)}.metrics div:last-child{border:0}.metrics b{display:block;font-size:27px;line-height:1.45;margin-top:4px;letter-spacing:-.7px}.metrics>div:first-child b{color:var(--brand)}.row{margin-top:16px}.row+.row{padding-top:14px;border-top:1px solid var(--line)}.note{padding:13px 16px;background:var(--tint);border-radius:9px;color:var(--brand);font-size:15px;margin-top:17px}.warn{background:#fff5e5;color:#915312}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}th,td{padding:16px 13px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-weight:500;background:#f8f8f7;color:var(--muted);font-size:14px;padding-block:12px}tr:last-child td{border:none}th:first-child,td:first-child{padding-left:19px}td small{display:block;font-size:13px}td:last-child,th:last-child{text-align:right;padding-right:17px}.pill{display:inline-block;border-radius:6px;font-weight:500;color:#1a7862;background:#e5f5ef;padding:3px 9px;font-size:13px}.bad{color:#af452a;background:#fceee8}.avatar{display:inline-grid;place-items:center;background:var(--tint);color:var(--brand);width:35px;height:35px;border-radius:50%;margin-right:10px;font-size:15px}.track{height:6px;border-radius:8px;background:#edeceb;margin-top:8px;overflow:hidden}.track div{background:var(--brand);height:100%;border-radius:8px}.switch{border-bottom:1px solid var(--line);display:flex;gap:24px;padding-bottom:10px;color:var(--muted)}.switch b{color:var(--brand);position:relative}.switch b:after{position:absolute;content:"";background:var(--brand);height:3px;bottom:-11px;left:0;right:0}.big{font-weight:650;font-size:32px}.code{font:15px Menlo,monospace}.dark{background:#183039;color:white;border:0}.dark p,.dark small{color:#c8d7d7}.dark button{color:#183039}.bars{height:111px;display:flex;gap:5%;border-bottom:1px solid var(--line);align-items:end;background:linear-gradient(transparent 49%,var(--line) 50%,transparent 51%)}.bars div{flex:1;text-align:center;background:#83abfb;border-radius:5px 5px 0 0;position:relative}.bars span{position:absolute;top:100%;left:0;right:0;font-size:13px;padding-top:5px;color:#717983}
+footer{justify-content:center;padding:19px;color:#727272;font-size:14px}dialog{border:0;border-radius:16px;width:440px;padding:27px;color:inherit;box-shadow:0 15px 60px #0002}dialog::backdrop{background:#151c2544}dialog input,dialog select{display:block;width:100%;margin:10px 0}dialog p{margin:12px 0}dialog .row{justify-content:flex-end}
+body.b{--brand:#255ed2;--tint:#eaf1ff;--muted:#657185;--line:#e4e9f0;color:#15233c}body.b aside{background:#f7f9fc}body.b header strong{font:700 21px Arial}body.b .metrics,body.b th{background:#f6f8fc}body.c{--brand:#17695d;--tint:#e8f4ef;--line:#dee8e4;color:#1b3530}body.c aside{display:none}body.c article{padding:24px 56px 36px}body.c .metrics,body.c th{background:#f5f9f7}body.c header{padding:0 54px}body.c nav button{border:0;color:#52635e}body.c nav .on{background:var(--tint);color:var(--brand);font-weight:600}
+aside{width:178px}article{padding:26px 29px}.wallet{display:flex;align-items:center;background:#49352f;color:white;border-radius:14px;padding:23px 28px}.wallet div{flex:1;padding:0 24px;border-right:1px solid #ffffff30}.wallet div:first-child{flex:1.35;padding-left:0}.wallet div:last-child{border:none}.wallet strong{display:block;line-height:1.3;font-size:36px;letter-spacing:-1px}.wallet b{font-size:22px}.wallet p,.wallet small{color:#efe7de}.notice{display:flex;align-items:center;background:#fff6ea;color:#9c571e;padding:10px 18px;border-radius:10px;margin-top:14px;font-size:15px}.notice b{padding-right:15px}.paper{overflow:auto}td,th{padding:14px 9px}td button.link{font-size:14px;padding:3px 5px}.foot{padding-top:9px}#who{white-space:nowrap;font-size:15px}.metrics b{font-size:23px}.metrics>div{padding:0 15px}.c .wallet{background:#143d39}.c .wallet p,.c .wallet small{color:#d6ede7}body.c header{padding:0 32px}body.c article{padding:26px 38px}body.c nav{gap:3px}body.c nav button{padding:9px 12px}.c .wallet div{padding-left:32px}.c header span{font-size:15px}header{gap:10px}.c #who>b{display:none}aside button{padding:12px 14px}aside .on{box-shadow:inset 3px 0 var(--brand)}@media(max-width:1100px){aside{width:155px}.wallet div{padding:0 13px}article{padding:24px 18px}body.c header{padding:0 15px}body.c nav button{padding:9px 7px}td,th{padding:12px 6px}}
+
+body{background:#f3f5f7;min-width:0}#shell{min-width:0;margin:18px auto;border-radius:16px;overflow:hidden;box-shadow:0 1px 5px #20354a15}
+.preview{background:#182633;color:#fff}.preview>div{margin:auto;display:flex;align-items:center;max-width:1240px;padding:14px 18px;gap:20px}.preview strong{font-size:15px;letter-spacing:.6px}.preview a,.preview button,.preview em{font-size:14px;border:0;padding:8px 14px;border-radius:7px;background:none;text-decoration:none;color:#dfebf2;font-style:normal;white-space:nowrap}.preview a.active,.preview a:hover,.preview button:hover{background:#364958;color:white}.preview a.active{box-shadow:inset 0 -2px #8fd1bd}.preview .links,.preview .toggle{display:flex;align-items:center;gap:3px}.preview .toggle{margin-left:auto}.preview .toggle a.active{background:#fcfcfc;color:#183039;box-shadow:none}.preview button{border:1px solid #ffffff40}.preview a:focus-visible,.preview button:focus-visible{outline:2px solid white}select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' stroke='%23566978' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;padding-right:32px}
+.paper{overflow:auto}footer{text-align:center}#who{white-space:nowrap}.metrics>div{min-width:0;overflow-wrap:anywhere}article>.metrics b{font-size:clamp(18px,2vw,26px)}
+@media(max-width:1150px){.preview>div{gap:9px}.preview a,.preview button{padding:8px 9px}#shell{margin:0;border-radius:0}header{padding:0 16px}body.c nav button{padding:10px 6px}body.c header{padding:0 16px}body.c header span{display:none}aside{width:160px;flex-shrink:0}article{padding:21px 17px}.wallet div{padding:0 14px}}
+@media(max-width:960px){.preview>div{flex-wrap:wrap;padding:10px 13px}.preview .links{width:100%;order:3}.preview .links a{flex:1;text-align:center}.preview .links,.preview .toggle{gap:4px}.preview a,.preview button{padding:7px 10px}.preview strong{font-size:14px}main{display:block}aside{width:100%;display:flex;flex-direction:row;overflow:auto;padding:8px;border-bottom:1px solid var(--line)}aside small,aside .sp{display:none}aside button{padding:9px 12px}aside svg{display:none}header,body.c header{height:auto;flex-wrap:wrap;gap:9px;padding:12px 16px}header nav{order:5;width:100%;overflow:auto}nav:empty{display:none}header span{display:none}body.c article,article{padding:19px 14px}.wallet{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:19px}.wallet div,body.c .wallet div{padding:0;border:none}.wallet strong{font-size:26px}.wallet b{font-size:21px}section,.bar,.row{flex-wrap:wrap;gap:9px}.bar{margin-bottom:14px}.row input{max-width:100%}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0;padding:15px 0}.metrics>div{padding:0 12px;border:0}.metrics>div:nth-child(2){border:0}dialog{max-width:95vw}h1{font-size:23px}.paper table{min-width:620px}.box{padding:14px}.notice{flex-wrap:wrap}.notice button{margin-left:auto}.big{font-size:25px}body.c nav button{padding:8px}.note{overflow-wrap:anywhere}.bars{gap:1.5%}.bars span{font-size:12px}.switch{gap:17px}}
+@media(max-width:540px){.preview .links a{padding:6px 4px;font-size:14px}.preview .toggle a,.preview button{padding:6px 9px}.preview em{padding:4px}.preview strong{font-size:14px;letter-spacing:0}.preview>div{gap:6px}.bar p{font-size:14px}#who{font-size:14px}#who .avatar{display:none}header strong,body.b header strong{font-size:19px}.metrics b{font-size:18px}body.c .metrics b{font-size:18px}.wallet strong{font-size:23px}.wallet b{font-size:19px}.notice{font-size:14px}.metrics>div:first-child:nth-last-child(3){grid-column:1/-1}footer{font-size:13px}.preview button{font-size:14px}.sp{flex:1 0 0}.row:has(input){align-items:stretch}.row:has(input) input{min-width:0;max-width:100%}article input{max-width:100%}}
+</style><body class="c"><div class="preview"><div><strong>原型预览</strong><div class="links"><a href="./index.html">一 · 云端账号</a><a href="./platform.html">二 · Token 平台</a><a href="./keys.html" class="active" aria-current="page">三 · 共享 Key</a></div><div class="toggle"><a href="./keys.html" class="active" aria-current="page">管理员</a><a href="./my-key.html">成员</a></div><button onclick="resetDemo()">重置</button></div></div><div id="shell"><header><div class="logo">L</div><strong>Lawrence</strong><span>团队 Key 管理</span><div class="sp"></div><nav></nav><div id="who"></div></header><main><aside></aside><article></article></main></div><footer>仅供演示，所有操作均使用模拟数据。点击顶部「重置」可恢复初始状态。</footer>
+<dialog><h3 id="dt"></h3><div id="dc"></div><div class="row"><button onclick="dlg.close()">关闭</button><button class="primary" id="ok">确定</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s),dlg=$('dialog'),money=n=>'¥'+n.toFixed(2),sp='<div class="sp"></div>',icon=['M3 4h18v16H3z M3 9h18 M15 14h3','M15 8a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M2 21q1-7 8-7t8 7 M19 6v6 M16 9h6','M4 20V10 M12 20V3 M20 20V7'],btn=(t,a,c='')=>'<button class="'+c+'" onclick="'+a+'">'+t+'</button>',act=(t,a)=>btn(t,a,'primary'),link=(t,a)=>btn(t,a,'link'),head=(t,p,b='')=>'<div class="bar"><div><h1>'+t+'</h1><p>'+p+'</p></div>'+b+'</div>',metrics=a=>'<div class="metrics">'+a.map(([l,n])=>'<div><small>'+l+'</small><b>'+n+'</b></div>').join('')+'</div>',table=(h,r)=>'<div class="paper"><table><thead><tr>'+h.split('|').map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+r.map(a=>'<tr>'+a.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',bar=n=>'<div class="track"><div style="width:'+Math.min(n,100)+'%;background:'+(n>=100?'#c16c4b':'var(--brand)')+'"></div></div>',pill=(s,e=false)=>'<span class="pill '+(e?'bad':'')+'">'+s+'</span>',av=n=>'<span class="avatar">'+n[0]+'</span>'+n,note=(s,w=false)=>'<div class="note '+(w?'warn':'')+'">'+s+'</div>',row=s=>'<div class="row">'+s+'</div>',box=(s,c='')=>'<div class="box '+c+'">'+s+'</div>',sub=(s,t)=>s+'<small>'+t+'</small>',field=(val)=>'<input id="amt" type="number" min="0" max="100000" step="1" value="'+val+'">',esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function modal(t,c,ok,cb){$('#dt').textContent=t;$('#dc').innerHTML=c;$('#ok').hidden=!ok;$('#ok').textContent=ok;$('#ok').onclick=()=>{if($('#amt')&&(!$('#amt').checkValidity()||!$('#amt').value))return;dlg.close();if(cb)cb();go(idx)};dlg.showModal()}
+let idx=0,balance=640
+const keyMode=document.body.classList.contains('c'), who=keyMode?'Key':'成员',cut=keyMode?0:20
+const tabs=['企业总览',keyMode?'Key 分配与限额':'成员与限额',keyMode?'全量 Key 流水':'全员消费流水','资金与操作记录']
+const entries=keyMode?[['K-031','林岚',300,180,0],['K-032','沈言',100,100,0],['K-033','许晴',200,80,0]]:[['周宁','管理员',500,60,0],['林岚','普通成员',300,180,0],['沈言','普通成员',100,100,0],['许晴','普通成员',200,20,20]]
+const purchases=keyMode?[[0,18,'Q-1875',30000,2000],[1,18,'Q-1873',40000,5000],[2,18,'Q-1871',65000,6000],[0,17,'Q-1810',80000,10000],[0,16,'Q-1610',12000,1000]]:[[1,18,'合同审阅',4,1.40],[3,18,'材料归档',7,2],[2,17,'法规检索',8,5],[1,17,'庭审材料整理',6,2.80],[0,16,'尽调备忘录',9,7.2],[1,16,'生成周报',3,.70]]
+let logs=purchases.map(([id,d,t,x,y],j)=>[id,d,t,x,y,keyMode?(4*x+12*y)/1e6:y,['15:42','14:20','13:06','11:30','10:28','09:08'][j]])
+const pool=entries.map((r,i)=>Math.round((r[3]-logs.filter(a=>a[0]==i).reduce((s,a)=>s+a[5],0))*1e6))
+for(let d=15;d>=1;d--)pool.forEach((val,i)=>{const v=Math.round(val/d);pool[i]-=v
+ if(keyMode){let n=v/4,o=Math.floor(n/6);logs.push([i,d,'Q-'+(10000+d*10+i),n-3*o,o,v/1e6,'10:00'])}
+ else logs.push([i,d,['文书批量审阅','案例检索','档案归类','材料比对'][i],Math.ceil(v/300000),0,v/1e6,'10:00'])})
+let auditItems=[['12-01 09:00','企业充值','订单 P-1001','＋¥1,000.00','周宁']],filter=-1,sd=1,ed=18,chosen=0,notice=''
+const remain=r=>Math.max(0,r[2]-r[3]-r[4]),avail=r=>r[5]?0:Math.min(balance-cut,remain(r)),status=r=>r[5]?'已暂停':!avail(r)?'已达限':r[3]+r[4]>=r[2]*.8?'接近上限':'正常'
+const col=(x,s)=>'<div><b>'+x+'</b><p>'+s+'</p></div>'
+const caption=()=>keyMode?'同一把 Key 的内外调用合并计费，责任成员不代表实际调用人。':'月限额按成员统一生效，换设备不会重置。'
+const record=(event,subject,detail)=>auditItems.unshift(['12-18 · 模拟',event,subject,detail,'周宁'])
+function go(i){
+ idx=i
+ const list=tabs.map((s,j)=>btn(s,'go('+j+')',i==j?'on':'')).join('')
+ if(keyMode)$('nav').innerHTML=list
+ else $('aside').innerHTML='<small>企业管理后台</small>'+list+'<div class="sp"></div><small>远川工作室<br>主账号 · 管理员</small>'
+ $('#who').innerHTML='<b>周宁</b>　'+pill('企业管理员')
+ $('article').innerHTML=[overview,manage,ledger,audit][idx]()
+}
+function overview(){
+ let alerts=entries.filter(r=>status(r)!='正常')
+ let cost=entries.reduce((s,x)=>s+x[3],0)
+ return head('企业总览','远川工作室　 /　 2026 年 12 月　 /　 全部'+who,section(btn('查看流水','openLogs(-1)')+act('企业充值','topup()')))+
+ '<div class="wallet"><div><small>企业当前可用（元）</small><strong>'+money(balance-cut)+'</strong></div>'+col(money(balance),'钱包余额')+col(money(cut),'执行中预占')+col(money(cost),'本月已消费')+'</div>'+
+ (alerts.length?'<div class="notice"><b>需要关注　</b>'+alerts.map(r=>r[0]+' '+status(r)).join('　·　')+sp+link('处理','go(1)')+'</div>':note('全部'+who+'均可正常使用。'))+
+ row('<h3>'+ (keyMode?'全企业 Key 用量':'团队成员用量')+'</h3><small>共 '+entries.length+' '+(keyMode?'把':'人')+'</small>'+sp+act(keyMode?'＋ 创建并分配':'＋ 添加成员','addNew()'))+roster(false)+'<p class="foot">'+caption()+'</p>'
+}
+function section(v){return '<section>'+v+'</section>'}
+function roster(full){
+ let shown=entries.map((r,i)=>[r,i]).filter(([r])=>!full||!chosen||(chosen==1?status(r)=='正常':status(r)!='正常'))
+ return table((keyMode?'Key 编号|责任成员':'成员|角色')+'|月限额|已用金额'+(keyMode?'':'|预占')+'|当前可用|状态|操作',shown.map(([r,i])=>{
+  let [a,n,l,u,h,off]=r
+  return [keyMode?'<b>'+a+'</b>':av(a),n,money(l),money(u)+bar(l?(u+h)*100/l:100),...keyMode?[]:[money(h)],money(avail(r)),pill(status(r),status(r)!='正常'),link('流水','openLogs('+i+')')+link('调额','edit('+i+')')+(keyMode||i!=0?link(off?'恢复':'暂停','toggle('+i+')'):'')]
+ }))+(!shown.length?note('没有符合条件的记录。'):'')
+}
+function manage(){
+return head(tabs[1],caption(),act(keyMode?'＋ 创建并分配':'＋ 添加成员','addNew()'))+section(['全部','正常','需要关注'].map((t,i)=>btn(t,'chosen='+i+';go(1)',chosen==i?'primary':'')).join('')+sp+'<small>企业可用　'+money(balance-cut)+'</small>')+roster(true)+note(keyMode?'暂停 Key 将同时停止两端的新调用。历史消费记录仍可查询。':'暂停仅影响付费调用。成员仍能登录，并且可以查看个人历史用量。')
+}
+function edit(i){
+ let r=entries[i]
+ modal('调整月限额 · '+r[0],'<p>原上限 '+money(r[2])+'　已用 '+money(r[3])+'　预占 '+money(r[4])+'</p>新的月限额（元）'+field(r[2])+'<p>修改只影响可调用金额，企业余额不会变化。已暂停的'+who+'还需手动恢复。</p>','保存限额',()=>{let l=+$('#amt').value;record('调整月限额',r[0],money(r[2])+' '+money(l));r[2]=l})
+}
+function toggle(i){
+ let r=entries[i],a=r[5]?'恢复':'暂停'
+ modal(a+'调用 · '+r[0],note((keyMode?'Lawrence 和外部工具将同时':'该成员将')+a+'新付费调用。已用额和历史流水保留。恢复后仍需满足余额及限额要求。',true),'确认'+a,()=>{r[5]=!r[5];record(a+'调用',r[0],status(r))})
+}
+function addNew(){
+ modal(keyMode?'创建并分配 Key':'添加成员',keyMode?'<p>选择尚未分配 Key 的成员</p><select id="nm">'+['叶晨','吴遥','曾言','王溪'].filter(n=>!entries.some(r=>r[1]==n)).map(n=>'<option>'+n+'</option>').join('')+'</select>':'<p>邀请邮箱</p><input type="email" required placeholder="name@example.com" id="nm" maxlength="40">','确认',()=>{})
+ $('#dc').insertAdjacentHTML('beforeend','<p>月限额（元）</p>'+field(0)+note(keyMode?'由责任成员在自己的账户中领取，管理员只看凭证编号。':'这是本地模拟邀请，不会发送邮件。')+'<p id="err"></p>')
+ $('#ok').onclick=()=>{
+ let inp=$('#nm'),n=inp.value.trim(),l=$('#amt')
+ if(!n||!inp.checkValidity()||!l.value||!l.checkValidity()||entries.some(r=>r[0]===n)){$('#err').textContent='请检查成员和月限额，不能重复添加。';return}
+ let newID=keyMode?'K-0'+(31+entries.length):esc(n)
+ entries.push([newID,keyMode?n:'普通成员',+l.value,0,0]);record(keyMode?'创建并分配':'添加成员',newID,(keyMode?n+'　':'')+money(+l.value));chosen=0;dlg.close();go(1)
+ }
+}
+function topup(){
+ modal('企业充值','<p>当前余额 '+money(balance)+'　充值金额（元）</p>'+field(500)+'<p>仅模拟企业钱包到账，不会触发支付。</p>','模拟到账',()=>{let n=+$('#amt').value;balance+=n;record('企业充值','演示订单','＋'+money(n))})
+ $('#amt').min=1
+}
+function openLogs(i){filter=i;sd=1;ed=18;go(2)}
+function selection(){return logs.filter(([id,d])=>(filter==-1||id==filter)&&d>=sd&&d<=ed)}
+const fmt=v=>'¥'+v.toFixed(keyMode?6:2),pad=n=>('0'+n).slice(-2)
+function cells([id,d,t,x,y,v,time]){
+ let r=entries[id]
+ return ['12-'+pad(d)+'　'+time,r[0],...keyMode?[r[1],t,x.toLocaleString(),y.toLocaleString()]:[t,x+' 次'],fmt(v)]
+}
+const columns=keyMode?'时间|Key 编号|责任成员|请求号|输入 Token|输出 Token|金额':'时间|成员|任务名称|模型调用|金额'
+function ledger(){
+ let a=selection(),sum=a.reduce((s,r)=>s+r[5],0),r=entries[filter],tot=r?r[3]:360
+ const sel=(k,n)=>'<select aria-label="'+k+'" onchange="'+k+'=+this.value;go(2)">'+Array.from({length:18},(_,j)=>'<option value="'+(j+1)+'" '+(j+1==n?'selected':'')+'>12 月 '+(j+1)+' 日</option>').join('')+'</select>'
+ return head(tabs[2],'企业管理员　 /　 远川工作室　 /　 2026 年 12 月',act('导出筛选结果','downloadCsv()'))+
+ section('<select aria-label="对象" onchange="filter=+this.value;go(2)"><option value="-1">全部'+who+'</option>'+entries.map((r,i)=>'<option value="'+i+'" '+(i==filter?'selected':'')+'>'+r[0]+(keyMode?' · '+r[1]:'')+'</option>').join('')+'</select>'+sel('sd',sd)+'至'+sel('ed',ed)+sp+link('重置筛选','openLogs(-1)'))+
+ metrics([['筛选合计',fmt(sum)],[keyMode?'请求数':'任务数',a.length],[r?r[0]+' 本月消费':'本月全企业消费',money(tot)],['企业本月已消费','¥360.00']])+
+ (keyMode?note(caption(),true):'')+
+ row('<h3>已结算明细</h3>'+sp+'<small>'+a.length+' 条记录　·　按时间倒序</small>')+
+ (a.length?table(columns,a.map(cells)):note(sd>ed?'开始日期需早于或等于结束日期。':'本时段未产生消费。'))
+}
+function downloadCsv(){
+ let data=[columns.split('|'),...selection().map(cells)].map(row=>row.map(v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8;'}));a.download=who+'消费流水.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),800)
+}
+function audit(){return head('资金与操作记录','企业主账号　 /　 2026 年 12 月　 /　 管理员操作留痕',act('企业充值','topup()'))+metrics([['累计充值',money(balance+360)],['本月消费','¥360.00'],['钱包余额',money(balance)],['企业可用',money(balance-cut)]])+row('<h3>充值及管理操作</h3>'+sp+link('查消费流水','openLogs(-1)'))+table('时间|操作|对象|变化|操作人',auditItems)+note('调额、暂停和恢复不影响企业钱包余额。消费扣款可在流水中逐项核对。')}
+
+function resetDemo(){for(let id of ['a','c','b','claim'])sessionStorage.removeItem('ldemo-'+id);location.reload()}
+const readDemo=id=>JSON.parse(sessionStorage.getItem('ldemo-'+id)||'null')
+const remember=(id,obj)=>sessionStorage.setItem('ldemo-'+id,JSON.stringify(obj))
+
+const keyId=keyMode?'c':'a',saved=readDemo(keyId)
+if(saved){entries.splice(0,entries.length,...saved.entries);auditItems=saved.auditItems;balance=saved.balance}
+const firstGo=go;go=function(i){firstGo(i);remember(keyId,{balance,entries,auditItems})}
+go(0)
+
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})</script></body></html>
